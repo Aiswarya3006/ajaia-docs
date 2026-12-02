@@ -1,0 +1,5 @@
+
+template_backup_*/
+design_backup_*/
+__pycache__/
+.env

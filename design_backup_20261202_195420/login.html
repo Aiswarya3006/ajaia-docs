@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in | Ajaia Docs</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:#f4f7ff;color:#17233e;min-height:100vh;display:grid;place-items:center}
+.wrap{width:min(950px,94%);min-height:560px;background:white;border-radius:24px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;box-shadow:0 24px 70px #263d751c}
+.hero{padding:55px;background:linear-gradient(145deg,#173e9b,#4778f5);color:white;display:flex;flex-direction:column;justify-content:space-between}
+.brand{font-size:24px;font-weight:800;letter-spacing:-1px}
+.hero h1{font-size:42px;line-height:1.15;margin:30px 0 15px}
+.hero p{color:#dce7ff;line-height:1.7}
+.hero .foot{font-size:13px;color:#dce7ff}
+.formside{padding:65px 55px;display:flex;flex-direction:column;justify-content:center}
+.formside h2{font-size:30px;margin:0 0 8px}
+.sub{color:#7a8498;margin:0 0 32px}
+label{display:block;font-size:14px;font-weight:650;margin:18px 0 8px}
+input{width:100%;padding:14px;border:1px solid #dce2ed;border-radius:10px;font-size:15px;outline:none}
+input:focus{border-color:#4778f5;box-shadow:0 0 0 3px #4778f51a}
+button{margin-top:25px;padding:15px;border:0;border-radius:10px;background:#315efb;color:white;font-size:15px;font-weight:700;cursor:pointer}
+button:hover{background:#244bd4}
+.errorlist{color:#d33;font-size:13px}
+@media(max-width:680px){.wrap{grid-template-columns:1fr}.hero{padding:28px;min-height:220px}.hero h1{font-size:30px;margin:20px 0 8px}.formside{padding:35px 28px}}
+</style>
+
+<!-- AJAIA_PREMIUM_DESIGN_V2 -->
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+ --primary:#635bff;
+ --primary2:#817aff;
+ --dark:#171c32;
+ --muted:#788198;
+ --bg:#f5f6fc;
+ --white:#fff;
+ --border:#e9ebf3;
+ --shadow:0 12px 35px rgba(30,35,80,.075);
+ --radius:18px;
+}
+
+* {box-sizing:border-box;}
+
+html {scroll-behavior:smooth;}
+
+body {
+ margin:0;
+ min-height:100vh;
+ color:var(--dark);
+ font-family:'DM Sans',sans-serif;
+ background:
+  radial-gradient(ellipse at 8% 5%,rgba(99,91,255,.13),transparent 32%),
+  radial-gradient(ellipse at 95% 95%,rgba(31,190,174,.09),transparent 30%),
+  var(--bg);
+ line-height:1.65;
+}
+
+h1,h2,h3,h4 {
+ font-family:'Manrope',sans-serif;
+ color:var(--dark);
+ letter-spacing:-.6px;
+ line-height:1.25;
+}
+
+h1 {font-size:clamp(28px,4vw,40px);font-weight:800;}
+h2 {font-size:26px;font-weight:800;}
+h3 {font-size:19px;font-weight:700;}
+
+p {color:var(--muted);}
+a {color:var(--primary);text-decoration:none;transition:.2s;}
+a:hover {color:#4438d4;}
+
+button,input[type=submit],.btn {
+ border:0;
+ border-radius:12px;
+ padding:12px 20px;
+ font-family:inherit;
+ font-size:14px;
+ font-weight:700;
+ cursor:pointer;
+ transition:.2s ease;
+}
+
+button[type=submit],input[type=submit],.btn-primary {
+ color:white;
+ background:linear-gradient(135deg,#766dff,#5146e5);
+ box-shadow:0 5px 14px rgba(99,91,255,.18);
+}
+
+button:hover,input[type=submit]:hover,.btn:hover {
+ transform:translateY(-2px);
+ box-shadow:0 10px 22px rgba(99,91,255,.2);
+}
+
+input:not([type=checkbox]):not([type=radio]),
+textarea,select {
+ width:100%;
+ padding:13px 15px;
+ border:1px solid #e0e4ef;
+ border-radius:12px;
+ background:white;
+ color:var(--dark);
+ font:inherit;
+ outline:none;
+ transition:.2s;
+}
+
+input:focus,textarea:focus,select:focus {
+ border-color:var(--primary);
+ box-shadow:0 0 0 4px rgba(99,91,255,.1);
+}
+
+label {display:block;margin:10px 0 6px;font-weight:700;color:#434b60;}
+
+.card,.panel,.document-card,.doc-card,.form-card,.auth-card,
+[class*="card"],[class*="panel"] {
+ border:1px solid var(--border);
+ border-radius:var(--radius);
+ background:rgba(255,255,255,.95);
+ box-shadow:var(--shadow);
+}
+
+.document-card,.doc-card {transition:.2s;}
+.document-card:hover,.doc-card:hover {transform:translateY(-3px);box-shadow:0 18px 40px rgba(30,35,80,.12);}
+
+table {
+ width:100%;
+ border-collapse:collapse;
+ background:white;
+ border-radius:14px;
+ overflow:hidden;
+}
+
+th {
+ background:#f4f5fb;
+ color:#626b81;
+ font-size:12px;
+ text-transform:uppercase;
+ letter-spacing:.5px;
+ text-align:left;
+}
+
+th,td {padding:14px 16px;border-bottom:1px solid var(--border);}
+tr:hover td {background:#fafaff;}
+
+.ql-toolbar.ql-snow {
+ border:1px solid var(--border)!important;
+ border-radius:14px 14px 0 0!important;
+ background:#fafaff;
+}
+
+.ql-container.ql-snow {
+ border:1px solid var(--border)!important;
+ border-radius:0 0 14px 14px!important;
+ background:white;
+ font-family:'DM Sans',sans-serif!important;
+}
+
+.ql-editor {min-height:350px;font-size:16px;line-height:1.8;padding:28px!important;}
+
+.messages,.message,.alert {
+ padding:13px 16px;
+ border-radius:12px;
+ background:#eafaf2;
+ color:#137a51;
+ border:1px solid #d1f0df;
+ margin:14px 0;
+}
+
+hr {border:0;border-top:1px solid var(--border);margin:24px 0;}
+small {color:var(--muted);}
+img {max-width:100%;}
+
+::selection {background:#dedbff;color:#30266f;}
+
+@media(max-width:700px) {
+ body {padding-left:12px;padding-right:12px;}
+ h1 {font-size:29px;}
+ h2 {font-size:23px;}
+ th,td {padding:10px;font-size:13px;}
+ .ql-editor {min-height:250px;padding:16px!important;}
+ button,input[type=submit] {max-width:100%;}
+}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<section class="hero">
+<div class="brand">✦ Ajaia Docs</div>
+<div><h1>Ideas become better together.</h1>
+<p>A simple, secure workspace to create, write and collaborate on your documents.</p></div>
+<div class="foot">Your workspace. Your ideas. Together.</div>
+</section>
+<section class="formside">
+<h2>Welcome back</h2>
+<p class="sub">Sign in to continue to your workspace.</p>
+<form method="post">
+{% csrf_token %}
+<label for="id_username">Username</label>
+<input id="id_username" name="username" type="text" placeholder="Enter your username" required autofocus>
+<label for="id_password">Password</label>
+<input id="id_password" name="password" type="password" placeholder="Enter your password" required>
+{% if form.errors %}<p class="errorlist">Username or password is incorrect.</p>{% endif %}
+<button type="submit">Sign in to Ajaia Docs →</button>
+</form>
+</section>
+</div>
+
+<p style="text-align:center;margin-top:20px;color:#667085">
+New to Ajaia Docs? <a href="{% url 'register' %}" style="color:#285bd4;font-weight:bold;text-decoration:none">Create an account</a>
+</p>
+
+</body></html>

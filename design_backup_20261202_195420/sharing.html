@@ -1,0 +1,183 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Share | Ajaia Docs</title>
+<style>
+body{margin:0;padding:35px 15px;background:#f4f6fb;font-family:Segoe UI,Arial;color:#1c2942}
+.card{max-width:650px;margin:auto;background:white;padding:30px;border-radius:16px;box-shadow:0 12px 35px #263d7510}
+a{color:#315efb;text-decoration:none}h1{margin-bottom:5px}
+p{color:#77839a}label{display:block;font-weight:650;margin:18px 0 7px}
+input,select{width:100%;padding:13px;border:1px solid #dce2ed;border-radius:8px}
+button{margin-top:18px;background:#315efb;color:white;border:0;border-radius:8px;padding:12px 18px;cursor:pointer}
+</style>
+<!-- AJAIA_PREMIUM_DESIGN_V2 -->
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+ --primary:#635bff;
+ --primary2:#817aff;
+ --dark:#171c32;
+ --muted:#788198;
+ --bg:#f5f6fc;
+ --white:#fff;
+ --border:#e9ebf3;
+ --shadow:0 12px 35px rgba(30,35,80,.075);
+ --radius:18px;
+}
+
+* {box-sizing:border-box;}
+
+html {scroll-behavior:smooth;}
+
+body {
+ margin:0;
+ min-height:100vh;
+ color:var(--dark);
+ font-family:'DM Sans',sans-serif;
+ background:
+  radial-gradient(ellipse at 8% 5%,rgba(99,91,255,.13),transparent 32%),
+  radial-gradient(ellipse at 95% 95%,rgba(31,190,174,.09),transparent 30%),
+  var(--bg);
+ line-height:1.65;
+}
+
+h1,h2,h3,h4 {
+ font-family:'Manrope',sans-serif;
+ color:var(--dark);
+ letter-spacing:-.6px;
+ line-height:1.25;
+}
+
+h1 {font-size:clamp(28px,4vw,40px);font-weight:800;}
+h2 {font-size:26px;font-weight:800;}
+h3 {font-size:19px;font-weight:700;}
+
+p {color:var(--muted);}
+a {color:var(--primary);text-decoration:none;transition:.2s;}
+a:hover {color:#4438d4;}
+
+button,input[type=submit],.btn {
+ border:0;
+ border-radius:12px;
+ padding:12px 20px;
+ font-family:inherit;
+ font-size:14px;
+ font-weight:700;
+ cursor:pointer;
+ transition:.2s ease;
+}
+
+button[type=submit],input[type=submit],.btn-primary {
+ color:white;
+ background:linear-gradient(135deg,#766dff,#5146e5);
+ box-shadow:0 5px 14px rgba(99,91,255,.18);
+}
+
+button:hover,input[type=submit]:hover,.btn:hover {
+ transform:translateY(-2px);
+ box-shadow:0 10px 22px rgba(99,91,255,.2);
+}
+
+input:not([type=checkbox]):not([type=radio]),
+textarea,select {
+ width:100%;
+ padding:13px 15px;
+ border:1px solid #e0e4ef;
+ border-radius:12px;
+ background:white;
+ color:var(--dark);
+ font:inherit;
+ outline:none;
+ transition:.2s;
+}
+
+input:focus,textarea:focus,select:focus {
+ border-color:var(--primary);
+ box-shadow:0 0 0 4px rgba(99,91,255,.1);
+}
+
+label {display:block;margin:10px 0 6px;font-weight:700;color:#434b60;}
+
+.card,.panel,.document-card,.doc-card,.form-card,.auth-card,
+[class*="card"],[class*="panel"] {
+ border:1px solid var(--border);
+ border-radius:var(--radius);
+ background:rgba(255,255,255,.95);
+ box-shadow:var(--shadow);
+}
+
+.document-card,.doc-card {transition:.2s;}
+.document-card:hover,.doc-card:hover {transform:translateY(-3px);box-shadow:0 18px 40px rgba(30,35,80,.12);}
+
+table {
+ width:100%;
+ border-collapse:collapse;
+ background:white;
+ border-radius:14px;
+ overflow:hidden;
+}
+
+th {
+ background:#f4f5fb;
+ color:#626b81;
+ font-size:12px;
+ text-transform:uppercase;
+ letter-spacing:.5px;
+ text-align:left;
+}
+
+th,td {padding:14px 16px;border-bottom:1px solid var(--border);}
+tr:hover td {background:#fafaff;}
+
+.ql-toolbar.ql-snow {
+ border:1px solid var(--border)!important;
+ border-radius:14px 14px 0 0!important;
+ background:#fafaff;
+}
+
+.ql-container.ql-snow {
+ border:1px solid var(--border)!important;
+ border-radius:0 0 14px 14px!important;
+ background:white;
+ font-family:'DM Sans',sans-serif!important;
+}
+
+.ql-editor {min-height:350px;font-size:16px;line-height:1.8;padding:28px!important;}
+
+.messages,.message,.alert {
+ padding:13px 16px;
+ border-radius:12px;
+ background:#eafaf2;
+ color:#137a51;
+ border:1px solid #d1f0df;
+ margin:14px 0;
+}
+
+hr {border:0;border-top:1px solid var(--border);margin:24px 0;}
+small {color:var(--muted);}
+img {max-width:100%;}
+
+::selection {background:#dedbff;color:#30266f;}
+
+@media(max-width:700px) {
+ body {padding-left:12px;padding-right:12px;}
+ h1 {font-size:29px;}
+ h2 {font-size:23px;}
+ th,td {padding:10px;font-size:13px;}
+ .ql-editor {min-height:250px;padding:16px!important;}
+ button,input[type=submit] {max-width:100%;}
+}
+
+</style>
+</head><body><div class="card">
+<a href="/">← Back to workspace</a><h1>Share document</h1><p>{{ doc.title }}</p>
+{% for message in messages %}<p>{{ message }}</p>{% endfor %}
+<form method="post">{% csrf_token %}
+<label>Registered user's email</label><input type="email" name="email" placeholder="colleague@example.com" required>
+<label>Permission level</label><select name="role"><option value="viewer">Viewer — can read</option><option value="editor">Editor — can make changes</option></select>
+<button type="submit">Share document</button></form>
+<h3>People with access</h3><p>Owner: {{ doc.owner.username }}</p>
+{% for share in shares %}<p>{{ share.user.email }} — {{ share.get_role_display }}</p>
+{% empty %}<p>No one else has access yet.</p>{% endfor %}
+</div></body></html>
